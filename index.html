@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lista de Tarefas</title>
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="bg-gray-100 p-5">
+
+    <h1 class="bg-gray-700 text-white text-center text-3xl font-bold p-4 rounded">
+        Lista de Tarefas
+    </h1>
+
+    <div class="grid md:grid-cols-3 gap-4 my-6">
+        <h4 class="bg-red-500 text-white text-center p-3 rounded">
+            Alta Prioridade
+        </h4>
+
+        <h4 class="bg-yellow-400 text-center p-3 rounded">
+            Prioridade Média
+        </h4>
+
+        <h4 class="bg-green-400 text-center p-3 rounded">
+            Prioridade Baixa
+        </h4>
+    </div>
+
+    <input
+        id="nome"
+        type="text"
+        placeholder="Digite a tarefa"
+        class="border border-gray-400 p-2 rounded w-full mb-4">
+
+    <select id="posicao">
+        <option value="alta">Tarefas de alto valor</option>
+        <option value="media">Tarefas de médio valor</option>
+        <option value="baixa">Tarefas de baixo valor</option>
+    </select>
+
+    <button
+        onclick="adicionar()"
+        class="bg-green-500 text-white px-4 py-2 rounded hover:bg-green-600">
+        Adicionar
+    </button>
+
+    <div class="flex justify-between bg-white rounded shadow p-4 mt-4 mb-4">
+        <p><strong>Pendentes:</strong> <span id="pendentes">0</span></p>
+        <p><strong>Concluídas:</strong> <span id="concluidas">0</span></p>
+    </div>
+
+    <h2 class="bg-gray-700 text-white text-center text-xl p-3 rounded mt-8">
+        Lista de Tarefas
+    </h2>
+
+    <ul id="prelista" class="bg-white rounded shadow p-4 mt-3"></ul>
+
+    <h2 class="bg-gray-700 text-white text-center text-xl p-3 rounded mt-8">
+        Tarefas Concluídas
+    </h2>
+
+    <ul id="convocados" class="bg-white rounded shadow p-4 mt-3"></ul>
+
+    <script src="./java.js"></script>
+
+</body>
+
+</html>
